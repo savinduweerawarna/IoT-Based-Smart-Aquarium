@@ -151,6 +151,10 @@ Add your real project photos here:
 ```
 <img width="852" height="409" alt="image" src="https://github.com/user-attachments/assets/0684a736-297a-45b0-aa62-6f214335e5c1" />
 <img width="403" height="270" alt="image" src="https://github.com/user-attachments/assets/e3c1d847-d104-4c61-910b-ea87a5eba372" />
+![2](https://github.com/user-attachments/assets/87c46f43-0001-4401-8271-97ea57ffda26)
+![3](https://github.com/user-attachments/assets/7e722340-8468-4721-a9fe-df7856d7fa0d)
+</p>
+
 ```
 </p>
 
